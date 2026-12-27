@@ -1,14 +1,8 @@
-#  GS (GSecurity Core)
+# GS
 
-> **Lightweight Security Policy Installer** - Minimal security baseline deployment tool.
+GS applies a Windows security template and local Group Policy settings from GSecurity. Use it when you want those settings without building a custom Windows image.
 
----
-
-##  Overview
-
-GS provides a minimal installation path for core GSecurity components. It deploys essential security policies and LGPO configuration for rapid system hardening.
-
----
+The changes affect the machine and can restrict sign-in, networking or applications. Export your current policy and test it on a spare computer before using the [installation steps](#installation). Removing the installer files does not undo applied policy.
 
 ##  What It Does
 
